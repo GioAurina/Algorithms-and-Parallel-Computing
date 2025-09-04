@@ -1,0 +1,3 @@
+/Users/giorgioaurina/Desktop/MAGISTRALE/APC/APC_shared_folder/Sperem/cmake-build-debug/CMakeFiles/Sperem.dir
+/Users/giorgioaurina/Desktop/MAGISTRALE/APC/APC_shared_folder/Sperem/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/giorgioaurina/Desktop/MAGISTRALE/APC/APC_shared_folder/Sperem/cmake-build-debug/CMakeFiles/rebuild_cache.dir

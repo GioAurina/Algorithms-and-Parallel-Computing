@@ -1,0 +1,3 @@
+/Users/giorgioaurina/Desktop/Assignment1/10715220/cmake-build-debug/CMakeFiles/Assignment1_initial.dir
+/Users/giorgioaurina/Desktop/Assignment1/10715220/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/giorgioaurina/Desktop/Assignment1/10715220/cmake-build-debug/CMakeFiles/rebuild_cache.dir
